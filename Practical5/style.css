@@ -1,0 +1,160 @@
+body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #dbeafe, #eff6ff);
+      margin: 0;
+      padding: 40px;
+    }
+
+    
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+    }
+
+
+    .admission {
+      font-size: 28px;
+      font-weight: bold;
+      color: #1e3a8a;
+      margin-bottom: 20px;
+    }
+
+
+    .inputbox {
+      margin-bottom: 20px;
+    }
+
+ 
+    .inputname {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      font-size: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      transition: border-color 0.3s ease;
+    }
+
+    input:focus, select:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+    }
+
+
+    input[type="file"] {
+      border:none;
+    }
+
+    .inputbox input[type="radio"] {
+      width: auto;
+      margin-right: 6px;
+    }
+
+    /* Submit Button */
+    button {
+      background: #2563eb;
+      color: #fff;
+      font-size: 20px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      width: 100%;
+      body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(to right, #dbeafe, #eff6ff);
+      margin: 0;
+      padding: 40px;
+    }
+
+    /* Container */
+    .container {
+      max-width: 600px;
+      margin: auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0px 6px 15px rgba(0,0,0,0.1);
+    }
+
+    /* Heading */
+    .admission {
+      font-size: 28px;
+      font-weight: bold;
+      color: #1e3a8a;
+      margin-bottom: 20px;
+    }
+
+    /* Input Box Wrapper */
+    .inputbox {
+      margin-bottom: 18px;
+    }
+
+    /* Labels */
+    .inputname {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #333;
+    }
+
+
+    input, select {
+      width: 100%;
+      padding: 10px;
+      font-size: 15px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+      
+    }
+
+    input:focus, select:focus {
+      border-color: #2563eb;
+      box-shadow: 0 0 5px rgba(37, 99, 235, 0.4);
+    }
+
+
+    input[type="file"] {
+      border: none;
+    }
+
+
+    .inputbox input[type="radio"] {
+      width: auto;
+      margin-right: 6px;
+    }
+
+    /* Submit Button */
+    button {
+      background: #2563eb;
+      color: #fff;
+      font-size: 16px;
+      padding: 12px;
+      border: none;
+      border-radius: 8px;
+      width: 100%;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #1e40af;
+    }

@@ -1,0 +1,12 @@
+#box{
+    background-color: blue;
+}
+.heading{
+    color: red;
+    text-align: center;
+    text-transform: capitalize;
+    font-family: 'Times New Roman', Times, serif;
+}
+button{
+    background-color: green;
+}

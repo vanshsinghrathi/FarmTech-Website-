@@ -1,0 +1,45 @@
+.carousel-container {
+    /* Set a specific width/height and position context for the arrows */
+    position: relative;
+    width: 80%; /* Example width */
+    margin: 0 auto;
+    overflow: hidden; /* Hide arrows that go outside, though you'll position them over it */
+}
+
+/* Make images line up horizontally and enable smooth scrolling */
+.image-wrapper {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth; /* Essential for smooth sliding when clicking arrows */
+    scroll-snap-type: x mandatory; /* Optional: Makes it snap to each image */
+}
+
+.image-wrapper img {
+    /* Define the size of each item */
+    min-width: 100%; /* Makes one image fill the container width */
+    height: 300px;
+    object-fit: cover;
+    scroll-snap-align: start; /* Snap to the start of the image */
+}
+
+/* Position the arrows */
+.arrow {
+    position: absolute;
+    top: 50%;
+    /* Use transform to center them perfectly regardless of their height */
+    transform: translateY(-50%); 
+    z-index: 10; /* Ensure they are above the images */
+    background: rgba(0, 0, 0, 0.5); /* Semi-transparent background */
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+.prev-arrow {
+    left: 10px;
+}
+
+.next-arrow {
+    right: 10px;
+}

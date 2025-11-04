@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🌾 FarmDirect - Connect with Farmers</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <!-- Customer View -->
+    <div id="customerView" class="customer-view">
+        <div class="header">
+            <div class="header-content">
+                <div class="header-top">
+                    <div class="logo">
+                        <h1>🌾 FarmDirect</h1>
+                        <p>Connect directly with farmers. No middleman. Fair prices.</p>
+                    </div>
+                    <div class="header-buttons">
+                        <button class="btn btn-white" onclick="switchToFarmer()">I am a Farmer</button>
+                        <button class="btn btn-light">
+                            🛒 Cart (<span id="cartCount">0</span>)
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="search-bar">
+                    <div class="search-wrapper">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" class="search-input" placeholder="Search for farmers, products..." id="searchInput" oninput="searchFarmers()">
+                    </div>
+                    <button class="btn btn-white">📍 Near Me</button>
+                </div>
+
+                <div class="categories">
+                    <button class="category-btn active" onclick="filterCategory('all')">All</button>
+                    <button class="category-btn" onclick="filterCategory('vegetables')">Vegetables</button>
+                    <button class="category-btn" onclick="filterCategory('grains')">Grains</button>
+                    <button class="category-btn" onclick="filterCategory('dairy')">Dairy</button>
+                    <button class="category-btn" onclick="filterCategory('fruits')">Fruits</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="container">
+            <!-- Premium Farmers Section -->
+            <div id="premiumSection">
+                <div class="section-title">
+                    <span style="font-size: 2rem;">⭐</span>
+                    <h2>Featured Top Buyers</h2>
+                    <span class="premium-badge">PREMIUM</span>
+                </div>
+                <div class="farmers-grid" id="premiumFarmers"></div>
+            </div>
+
+            <!-- Regular Farmers Section -->
+            <div>
+                <h2 style="font-size: 2rem; color: #1f2937; margin-bottom: 1.5rem;">All Farmers Near You</h2>
+                <div class="farmers-grid" id="regularFarmers"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Farmer Dashboard -->
+    <div id="farmerDashboard" class="farmer-dashboard">
+        <div style="min-height: 100vh; background: linear-gradient(135deg, #f0fdf4 0%, #d1fae5 100%); padding: 2rem;">
+            <div class="container">
+                <div class="dashboard-header">
+                    <div class="dashboard-header-content">
+                        <div>
+                            <h1 style="font-size: 2rem; color: #16a34a; margin-bottom: 0.5rem;">Farmer Dashboard</h1>
+                            <p style="color: #6b7280;">Manage your products and reach customers directly</p>
+                        </div>
+                        <button class="btn btn-white" onclick="switchToCustomer()">Switch to Customer View</button>
+                    </div>
+                </div>
+
+                <!-- Premium Banner -->
+                <div class="premium-banner">
+                    <div class="premium-content">
+                        <div class="premium-info">
+                            <h2>⭐ Become a TOP BUYER</h2>
+                            <p style="font-size: 1.125rem; margin-bottom: 1rem;">Get featured at the top and reach 10x more customers!</p>
+                            <ul>
+                                <li>✓ Featured placement above all listings</li>
+                                <li>✓ Priority in search results</li>
+                                <li>✓ Verified badge and premium profile</li>
+                                <li>✓ 300% more visibility to customers</li>
+                                <li>✓ Direct promotion in customer notifications</li>
+                            </ul>
+                            <div class="pricing">
+                                <div class="price-card">
+                                    <p>Monthly Plan</p>
+                                    <p>Rs 2,999/month</p>
+                                </div>
+                                <div class="price-card">
+                                    <p>Yearly Plan (Save 30%)</p>
+                                    <p>Rs 24,999/year</p>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn-subscribe">Subscribe Now</button>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <div>
+                                <p class="stat-label">Total Views</p>
+                                <p class="stat-value" style="color: #16a34a;">1,234</p>
+                            </div>
+                            <span class="stat-icon" style="color: #16a34a;">📈</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <div>
+                                <p class="stat-label">Messages</p>
+                                <p class="stat-value" style="color: #2563eb;">42</p>
+                            </div>
+                            <span class="stat-icon" style="color: #2563eb;">💬</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <div>
+                                <p class="stat-label">Orders</p>
+                                <p class="stat-value" style="color: #7c3aed;">28</p>
+                            </div>
+                            <span class="stat-icon" style="color: #7c3aed;">🛒</span>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-header">
+                            <div>
+                                <p class="stat-label">Revenue</p>
+                                <p class="stat-value" style="color: #f97316;">Rs 45,670</p>
+                            </div>
+                            <span class="stat-icon" style="color: #f97316;">💰</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Products Section -->
+                <div class="products-section">
+                    <h2 style="font-size: 1.5rem; color: #1f2937; margin-bottom: 1rem;">Your Products</h2>
+                    <button class="btn" style="width: 100%; background: #16a34a; color: white; margin-bottom: 1rem;">+ Add New Product</button>
+                    <div class="product-list">
+                        <div class="product-item">
+                            <span style="color: #374151;">Tomatoes - Rs 30/kg - Stock: 500kg</span>
+                            <div class="product-actions">
+                                <button class="btn btn-edit">Edit</button>
+                                <button class="btn btn-delete">Delete</button>
+                            </div>
+                        </div>
+                        <div class="product-item">
+                            <span style="color: #374151;">Potatoes - Rs 25/kg - Stock: 800kg</span>
+                            <div class="product-actions">
+                                <button class="btn btn-edit">Edit</button>
+                                <button class="btn btn-delete">Delete</button>
+                            </div>
+                        </div>
+                        <div class="product-item">
+                            <span style="color: #374151;">Onions - Rs 40/kg - Stock: 600kg</span>
+                            <div class="product-actions">
+                                <button class="btn btn-edit">Edit</button>
+                                <button class="btn btn-delete">Delete</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Chat Modal -->
+    <div id="chatModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-header-info">
+                    <span id="chatFarmerAvatar" style="font-size: 2.5rem;"></span>
+                    <div>
+                        <h3 id="chatFarmerName" style="font-size: 1.25rem; font-weight: bold;"></h3>
+                        <p style="font-size: 0.875rem; color: #bbf7d0;">Online - Typically replies instantly</p>
+                    </div>
+                </div>
+                <button class="close-btn" onclick="closeChat()">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="chat-messages" id="chatMessages"></div>
+            </div>
+            <div class="modal-footer">
+                <div class="chat-input">
+                    <input type="text" placeholder="Type your message..." id="messageInput" onkeypress="handleKeyPress(event)">
+                    <button class="btn btn-chat" onclick="sendMessage()">
+                        ✉️ Send
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal video-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-header-info">
+                    <span style="font-size: 1.5rem;">📹</span>
+                    <div>
+                        <h3 id="videoFarmerName" style="font-size: 1.125rem; font-weight: bold;"></h3>
+                        <p style="font-size: 0.875rem; color: #bfdbfe;">Connected - High Quality</p>
+                    </div>
+                </div>
+                <button class="close-btn" onclick="closeVideo()">✕</button>
+            </div>
+            <div class="video-container">
+                <div class="video-content">
+                    <div class="video-icon">📹</div>
+                    <h3>Live Video Call</h3>
+                    <p>Farmer is showing their products live</p>
+                    <div class="video-features">
+                        <p style="font-size: 1.125rem; margin-bottom: 1rem; color: white;">See the quality of products in real-time!</p>
+                        <ul>
+                            <li>✓ View product freshness</li>
+                            <li>✓ Ask questions directly</li>
+                            <li>✓ Negotiate prices face-to-face</li>
+                            <li>✓ Build trust with your farmer</li>
+                        </ul>
+                    </div>
+                    <div class="video-controls">
+                        <button class="btn btn-action btn-end" onclick="closeVideo()">End Call</button>
+                        <button class="btn btn-action btn-mute">🔇 Mute</button>
+                        <button class="btn btn-action btn-add" onclick="addToCartFromVideo()">🛒 Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Farmers Data
+        const farmers = [
+            {
+                id: 1,
+                name: "Rajesh Kumar",
+                location: "Pitampura, Delhi",
+                distance: 2.5,
+                rating: 4.8,
+                products: ["Tomatoes", "Potatoes", "Onions"],
+                priceRange: "Rs 20-50 per kg",
+                image: "🌾",
+                verified: true,
+                topBuyer: true,
+                description: "Organic vegetables, pesticide-free farming",
+                category: "vegetables"
+            },
+            {
+                id: 2,
+                name: "Priya Sharma",
+                location: "Rohini, Delhi",
+                distance: 5.2,
+                rating: 4.9,
+                products: ["Wheat", "Rice", "Pulses"],
+                priceRange: "Rs 30-80 per kg",
+                image: "🌾",
+                verified: true,
+                topBuyer: true,
+                description: "Premium quality grains, direct from farm",
+                category: "grains"
+            },
+            {
+                id: 3,
+                name: "Amarjit Singh",
+                location: "Karnal, Haryana",
+                distance: 125,
+                rating: 4.7,
+                products: ["Milk", "Ghee", "Paneer"],
+                priceRange: "Rs 50-150 per kg",
+                image: "🥛",
+                verified: true,
+                topBuyer: true,
+                description: "Fresh dairy products, A2 milk available",
+                category: "dairy"
+            },
+            {
+                id: 4,
+                name: "Sunita Devi",
+                location: "Sohna, Haryana",
+                distance: 45,
+                rating: 4.6,
+                products: ["Spinach", "Cauliflower", "Cabbage"],
+                priceRange: "Rs 15-40 per kg",
+                image: "🥬",
+                verified: true,
+                topBuyer: false,
+                description: "Fresh leafy vegetables daily",
+                category: "vegetables"
+            },
+            {
+                id: 5,
+                name: "Mohan Lal",
+                location: "Baghpat, UP",
+                distance: 60,
+                rating: 4.5,
+                products: ["Sugarcane", "Jaggery", "Sugar"],
+                priceRange: "Rs 25-60 per kg",
+                image: "🎋",
+                verified: true,
+                topBuyer: false,
+                description: "Traditional jaggery and sugar products",
+                category: "grains"
+            },
+            {
+                id: 6,
+                name: "Kavita Patel",
+                location: "Meerut, UP",
+                distance: 70,
+                rating: 4.8,
+                products: ["Mangoes", "Guava", "Papaya"],
+                priceRange: "Rs 40-120 per kg",
+                image: "🥭",
+                verified: true,
+                topBuyer: false,
+                description: "Seasonal fresh fruits, export quality",
+                category: "fruits"
+            }
+        ];
+
+        let cart = [];
+        let favorites = [];
+        let currentCategory = 'all';
+        let searchQuery = '';
+        let selectedFarmer = null;
+        let chatMessages = [];
+
+        // Initialize the page
+        function init() {
+            renderFarmers();
+            updateCartCount();
+        }
+
+        // Switch between views
+        function switchToFarmer() {
+            document.getElementById('customerView').classList.add('hidden');
+            document.getElementById('farmerDashboard').classList.add('active');
+        }
+
+        function switchToCustomer() {
+            document.getElementById('customerView').classList.remove('hidden');
+            document.getElementById('farmerDashboard').classList.remove('active');
+        }
+
+        // Filter farmers by category
+        function filterCategory(category) {
+            currentCategory = category;
+            
+            // Update active button
+            const buttons = document.querySelectorAll('.category-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+            
+            renderFarmers();
+        }
+
+        // Search farmers
+        function searchFarmers() {
+            searchQuery = document.getElementById('searchInput').value.toLowerCase();
+            renderFarmers();
+        }
+
+        // Filter and render farmers
+        function renderFarmers() {
+            const filteredFarmers = farmers.filter(farmer => {
+                const matchesCategory = currentCategory === 'all' || farmer.category === currentCategory;
+                const matchesSearch = searchQuery === '' || 
+                    farmer.name.toLowerCase().includes(searchQuery) ||
+                    farmer.products.some(p => p.toLowerCase().includes(searchQuery));
+                return matchesCategory && matchesSearch;
+            });
+
+            const premiumFarmers = filteredFarmers.filter(f => f.topBuyer);
+            const regularFarmers = filteredFarmers.filter(f => !f.topBuyer);
+
+            document.getElementById('premiumFarmers').innerHTML = premiumFarmers.map(createFarmerCard).join('');
+            document.getElementById('regularFarmers').innerHTML = regularFarmers.map(createFarmerCard).join('');
+
+            // Show/hide premium section
+            document.getElementById('premiumSection').style.display = premiumFarmers.length > 0 ? 'block' : 'none';
+        }
+
+        // Create farmer card HTML
+        function createFarmerCard(farmer) {
+            const isFavorite = favorites.includes(farmer.id);
+            const isPremium = farmer.topBuyer;
+            
+            return `
+                <div class="farmer-card ${isPremium ? 'premium' : ''}">
+                    <div class="farmer-header">
+                        <div class="farmer-info">
+                            <div class="farmer-avatar">${farmer.image}</div>
+                            <div>
+                                <div class="farmer-name">
+                                    ${farmer.name}
+                                    ${farmer.verified ? '<span style="color: #2563eb;">✓</span>' : ''}
+                                </div>
+                                <div class="farmer-location">
+                                    📍 ${farmer.location} (${farmer.distance}km)
+                                </div>
+                            </div>
+                        </div>
+                        <button class="heart-btn ${isFavorite ? 'active' : ''}" onclick="toggleFavorite(${farmer.id})">
+                            ${isFavorite ? '❤️' : '🤍'}
+                        </button>
+                    </div>
+                    
+                    <div class="rating">
+                        <span class="star">⭐</span>
+                        <span class="rating-text">${farmer.rating}</span>
+                        <span style="color: #6b7280; font-size: 0.875rem;">(${Math.floor(Math.random() * 200) + 50} reviews)</span>
+                    </div>
+                    
+                    <div class="description">${farmer.description}</div>
+                    
+                    <div class="products">
+                        ${farmer.products.map(product => `
+                            <span class="product-tag">${product}</span>
+                        `).join('')}
+                    </div>
+                    
+                    <div class="price">${farmer.priceRange}</div>
+                    
+                    <div class="action-buttons">
+                        <button class="btn-action btn-chat" onclick="openChat(${farmer.id})">
+                            💬 Chat
+                        </button>
+                        <button class="btn-action btn-video" onclick="openVideo(${farmer.id})">
+                            📹 Video
+                        </button>
+                    </div>
+                </div>
+            `;
+        }
+
+        // Toggle favorite
+        function toggleFavorite(farmerId) {
+            if (favorites.includes(farmerId)) {
+                favorites = favorites.filter(id => id !== farmerId);
+            } else {
+                favorites.push(farmerId);
+            }
+            renderFarmers();
+        }
+
+        // Open chat modal
+        function openChat(farmerId) {
+            selectedFarmer = farmers.find(f => f.id === farmerId);
+            document.getElementById('chatFarmerAvatar').textContent = selectedFarmer.image;
+            document.getElementById('chatFarmerName').textContent = selectedFarmer.name;
+            
+            chatMessages = [
+                { sender: 'farmer', text: 'Hello! How can I help you today?', time: new Date().toLocaleTimeString() }
+            ];
+            
+            renderChatMessages();
+            document.getElementById('chatModal').classList.add('active');
+        }
+
+        // Close chat modal
+        function closeChat() {
+            document.getElementById('chatModal').classList.remove('active');
+            selectedFarmer = null;
+        }
+
+        // Render chat messages
+        function renderChatMessages() {
+            const chatContainer = document.getElementById('chatMessages');
+            chatContainer.innerHTML = chatMessages.map(msg => `
+                <div class="message ${msg.sender}">
+                    <p>${msg.text}</p>
+                    <p class="message-time">${msg.time}</p>
+                </div>
+            `).join('');
+            chatContainer.scrollTop = chatContainer.scrollHeight;
+        }
+
+        // Send message
+        function sendMessage() {
+            const input = document.getElementById('messageInput');
+            const text = input.value.trim();
+            
+            if (text && selectedFarmer) {
+                chatMessages.push({
+                    sender: 'customer',
+                    text: text,
+                    time: new Date().toLocaleTimeString()
+                });
+                
+                input.value = '';
+                renderChatMessages();
+                
+                // Simulate farmer response
+                setTimeout(() => {
+                    chatMessages.push({
+                        sender: 'farmer',
+                        text: 'Thank you for your interest! I can offer you the best quality at competitive prices. What quantity do you need?',
+                        time: new Date().toLocaleTimeString()
+                    });
+                    renderChatMessages();
+                }, 1500);
+            }
+        }
+
+        // Handle Enter key in chat
+        function handleKeyPress(event) {
+            if (event.key === 'Enter') {
+                sendMessage();
+            }
+        }
+
+        // Open video modal
+        function openVideo(farmerId) {
+            selectedFarmer = farmers.find(f => f.id === farmerId);
+            document.getElementById('videoFarmerName').textContent = 'Video Call with ' + selectedFarmer.name;
+            document.getElementById('videoModal').classList.add('active');
+        }
+
+        // Close video modal
+        function closeVideo() {
+            document.getElementById('videoModal').classList.remove('active');
+            selectedFarmer = null;
+        }
+
+        // Add to cart from video
+        function addToCartFromVideo() {
+            if (selectedFarmer) {
+                cart.push({
+                    farmerId: selectedFarmer.id,
+                    farmerName: selectedFarmer.name,
+                    product: selectedFarmer.products[0],
+                    price: 50
+                });
+                updateCartCount();
+                alert('Added to cart!');
+            }
+        }
+
+        // Update cart count
+        function updateCartCount() {
+            document.getElementById('cartCount').textContent = cart.length;
+        }
+
+        // Initialize on page load
+        window.onload = init;
+    </script>
+</body>
+</html>

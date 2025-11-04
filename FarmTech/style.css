@@ -1,0 +1,927 @@
+*{
+    margin: 0;
+   font-family: 'Poppins', sans-serif;
+    border: border-box;
+}
+header{
+/* optional for visual depth */
+
+}
+.logo{
+    height: 54px;
+    position:static;
+
+     
+
+
+    font-size: 12px;
+    background-color: #32312f;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+    display: flex;
+    
+}
+.logo-img {
+  height: 50px;
+  border-radius: 8px;              /* Soft corners */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Subtle shadow */
+  transition: transform 0.3s ease;
+  margin-left: 10px; /* Smooth hover effect */
+}
+
+.logo-img:hover {
+  transform: scale(1.1);           /* Slight zoom on hover */
+  cursor: pointer;                 /* Indicates interactivity */
+}
+
+.logoch{
+  font-size: 32px;
+  font-weight: bold;
+  background: linear-gradient(to right, #AEEA00, #66BB6A);
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+
+
+}
+
+.buy-button {
+  background-color: #AEEA00;
+  color:#1B5E20;
+  border:  2px solid #66BB6A;
+  border-radius: 10%;
+  height: 32px;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  margin-right: 10px; /* Smooth animation */
+}
+
+.buy-button:hover {
+  background-color:#76FF03; /* Change background on hover */
+  color: white;                /* Optional: change text color */
+  transform: scale(1.05);      /* Slight zoom effect */
+  cursor: pointer;             /* Show pointer on hover */
+}
+.login-btn {
+  background-color: #AEEA00;
+  color:#1B5E20;
+  border:  2px solid #66BB6A;
+  border-radius: 10%;
+  height: 32px;
+  transition: all 0.3s ease;
+  font-weight: bold;
+  margin-right: 10px;
+  /* Smooth animation */
+}
+.login-button{
+     text-decoration: none;
+}
+
+.login-btn:hover {
+  background-color:#76FF03; /* Change background on hover */
+  color: white;                /* Optional: change text color */
+  transform: scale(1.05);      /* Slight zoom effect */
+  cursor: pointer;             /* Show pointer on hover */
+}
+.nav-address{
+    height: 42px;
+    background-color: #33691E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);   
+}
+.mail{
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+
+}
+.mail i {
+    color: yellow;
+    font-size: large;
+    font-weight: bold;
+}
+.mail-id{
+    margin-left: 5px;
+    font-size: 1rem;
+    font-weight: 700;
+}
+.contact{
+    display: flex;
+    font-weight: bold;
+    font-weight: bold;
+    
+}
+.contact i {
+    color: rgb(12, 133, 220);
+}
+.contact-id{
+    margin-left: 5px;
+  
+
+}
+.location{
+    display: flex;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+.location i {
+    color: #0f20b3;
+}
+.location-id{
+    margin-left: 5px;
+    ;
+}
+.nav-button{
+    height: 50px;
+   background: linear-gradient(to bottom, #2E7D32, #1B5E20);
+   justify-content: center;
+   align-items: center;
+   display: flex;
+
+
+    justify-content: space-around;
+    
+}
+
+.search-icon{
+  background-color: #66BB6A;
+  border: 2px solid #388E3C;
+  color: white;
+  position: relative;
+  display: inline-block;
+
+    font-size: large;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    border-radius: 10%;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 12px;  
+ 
+    
+
+
+}
+
+.search-icon.active #searchInput {
+  display: inline-block;
+}
+#searchInput {
+  display: none;
+  position: absolute;
+  top: 0;
+  left: 30px;
+  padding: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+.search-icon:hover{
+    cursor: pointer;
+    background-color: limegreen; /* Change background on hover */
+    color: white;                /* Optional: change text color */
+    transform: scale(1.05); 
+
+    
+
+}
+.all-button{
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 400;
+            transition: all 0.3s;
+            font-size: 0.875rem;
+                        background: white;
+            color:#388E3C;
+}
+.dairy-button{
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 400;
+            transition: all 0.3s;
+            background: #388E3C;
+            color:#ffffff;
+            font-size: 0.875rem;
+}
+.fruits-button{
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            font-weight: 400;
+            transition: all 0.3s;
+            background-color:#388E3C;
+            color: white; 
+            font-size: 0.875rem;
+}
+.veg-button{
+            padding: 0.75rem 1rem;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            
+            transition: all 0.3s;
+            background-color:#388E3C;
+            color:white; 
+            justify-content: center;
+            align-items: center;
+            font-size: 0.85rem;
+            position: relative;
+            top: -13%;
+}
+.all-button:hover{
+    cursor: pointer;
+    background-color: limegreen; /* Change background on hover */
+    color: white;                /* Optional: change text color */
+    transform: scale(1.05); 
+}
+.dairy-button:hover{
+    cursor: pointer;
+    background-color: limegreen; /* Change background on hover */
+    color: white;                /* Optional: change text color */
+    transform: scale(1.05); 
+}.fruits-button:hover{
+    cursor: pointer;
+    background-color: limegreen; /* Change background on hover */
+    color: white;                /* Optional: change text color */
+    transform: scale(1.05); 
+}.veg-button:hover{
+    cursor: pointer;
+    background-color: limegreen; /* Change background on hover */
+    color: white;                /* Optional: change text color */
+    transform: scale(1.05); 
+}
+
+.hero-section {
+  height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-image: url('farming.jpg');
+  background-size: cover;
+  background-position: center;
+  padding: 0 20px;
+  border: 5px solid rgb(149, 232, 149);
+}
+.hero-section {
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.hero-section:hover {
+  transform: scale(1.01);
+
+  cursor: pointer;
+}
+.fade-in-text {
+  font-size: 2rem;
+  color: rgb(255, 255, 255);
+  max-width: 800px;
+  text-align: center;
+  line-height: 1.5;
+}
+
+.fade-in-text span {
+  opacity: 0;
+  animation: fadeIn 0.2s ease forwards;
+  animation-delay: var(--delay);
+  display: inline-block;
+  margin-right: 4px;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.box{
+    height: 300px;
+    display: flex;
+    background: linear-gradient(to right,rgb(226, 227, 152),rgb(255, 255, 255));
+}
+.box1 {
+  position: relative;
+  top: -5%;
+  height: 300px;
+  width: 50%;
+  border-radius: 0%;
+  margin-left: 5px;
+  border: rgb(248, 248, 182) 5px solid;
+
+  
+
+}
+.box1{
+    background-image: url(tractor.jpg);
+    background-size: cover;
+}
+.box2{
+    width: 50%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    margin-left: 10px;
+    padding-left: 5px;
+}
+.box2-content span {
+  opacity: 0;
+  animation: fadeIn 0.5s ease forwards;
+  animation-delay: var(--delay);
+  display: inline-block;
+  margin-right: 4px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.box3 {
+  height: 300px;
+  background: linear-gradient(to left, rgb(238, 166, 166), rgb(248, 248, 215));
+  display: flex;
+  border-radius: 8px;
+  overflow: hidden;
+  top: 5%;
+}
+
+.box3-content {
+  width: 50%;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4e342e; /* earthy brown for readability */
+  font-size: 1.1rem;
+  line-height: 1.6;
+  font-weight: 700;
+}
+
+.box4 {
+  background-image: url(fruit.png);
+  background-size: cover;
+  width: 50%;
+  position: relative;
+  top: -5%;
+  border: 5px solid rgb(255, 248, 213);
+
+}
+
+.boxes3{
+    height: 300px;
+    display: flex;
+    justify-content: space-around;
+    background: linear-gradient(to bottom, #FFC30B, #e9d5af);
+    
+}
+.box-1{
+    width: 33%;
+    background-image: url(honey.png);
+    background-size: cover;
+    height: 280px;
+    border: 5px solid #f5de98;
+    position: relative;
+    top: 0%;
+
+    
+
+
+
+}
+.box-2{
+    width: 33%;
+    background-image: url(milk.jpg);
+    background-size: cover;
+    height: 280px;
+    border:5px solid  rgb(253, 243, 181);
+
+
+}
+.box-3{
+    width: 33%;
+    background-image: url(butter.png);
+    background-size: cover;
+    height: 280px;
+    border: 5px solid wheat;
+
+
+}
+.boxescontent{
+    display: flex;
+    justify-content: space-around;
+    height: 100px;
+    justify-content: center;
+    background: linear-gradient(to bottom,wheat,rgb(245, 245, 245));
+    
+}
+.b1{
+    height: 50%;
+    font-size: large;
+    line-height: 2.5ch;
+    inline-size: none;
+    
+
+
+    
+
+}
+.b2{
+    height: 50%;
+    font-size: large;
+    line-height: 2.5ch;
+    inline-size: none;
+    
+
+
+    
+
+}
+.b3{
+    height: 50%;
+    font-size: large;
+    line-height: 2.5ch;
+    inline-size: none;
+    
+
+
+    
+
+}
+
+.products{
+    background-color: wheat;
+    height: 180px;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.ourproducts{
+    background-color: lemonchiffon;
+    height: 180px;
+    width: 180px;
+    border-radius: 100%;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5rem;
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+/* CSS */
+.product-card {
+  width: 100%;
+  max-width: 320px;
+  background: #fff8e1;
+  border: 1px solid #f0d98c;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin: 16px auto;
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+.product-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.product-info {
+  padding: 16px;
+}
+
+.product-info h3 {
+  margin: 0 0 8px;
+  color: #5c3d00;
+}
+
+.product-info p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  color: #4a4a4a;
+}
+
+.price {
+  font-weight: bold;
+  color: #a66f00;
+}
+
+.buy-btn {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background-color: #ffc107;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.buy-btn:hover {
+  background-color: #e0a800;
+}
+.listproduct{
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    justify-content: space-around;
+}
+@media only screen and (max-width: 455px) {
+  .listproduct{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .grainsandgeneral{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .vegetableslist{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .fruits-list{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+  }
+  .boxes3{
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  .boxescontent{
+    flex-direction: row;
+  }
+}
+.honey{
+  padding: 20px 20px;
+  background: linear-gradient(to bottom,rgb(210, 189, 150),rgb(255, 255, 255));
+  align-items: center;
+  justify-content: center;
+  display: flex;
+  
+}
+.grainsandgeneral{
+    background:linear-gradient(to bottom,wheat,white);
+    padding: 20px 20px;
+    align-items: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.product-list{
+    display: flex;
+}
+.vegetableslist{
+    display: flex;
+}
+.vegetable{
+    padding: 20px 20px;
+    background : linear-gradient(to bottom,rgb(72, 154, 5),white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.product-veg {
+  width: 100%;
+  max-width: 320px;
+  background: #d1e9c8;
+  border: 1px solid #4dd22e;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  margin: 16px auto;
+  font-family: 'Segoe UI', sans-serif;
+
+}
+
+.product-img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.veg-info {
+  padding: 16px;
+}
+
+.veg-info h3 {
+  margin: 0 0 8px;
+  color: #531325;
+}
+
+.veg-info p {
+  margin: 4px 0;
+  font-size: 0.95rem;
+  color: #010301;
+}
+
+.veg-price {
+  font-weight: bold;
+  color: #a66f00;
+}
+
+.veg-button {
+  margin-top: 12px;
+  padding: 10px 16px;
+  background-color: #039508;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.veg-button:hover {
+  background-color: #56df07;
+}
+.fruits-list{
+    display: flex;
+}
+
+/* --- Customer Experience Section Styles --- */
+
+.customer-experience {
+    padding: 60px 20px;
+    background-color: #f8fcf5; /* Light, natural background */
+    text-align: center;
+}
+
+.section-title {
+    font-size: 2.5em;
+    color: #38761d; /* Darker green for a strong header */
+    margin-bottom: 40px;
+    font-weight: 700;
+}
+
+.testimonials-grid {
+    display: flex;
+    gap: 30px;
+    max-width: 1200px; /* Adjust to match your main content width */
+    margin: 0 auto;
+    flex-wrap: wrap; /* Allows cards to wrap on smaller screens */
+    justify-content: center;
+}
+
+.testimonial-card {
+    flex: 1; /* Allows columns to grow/shrink */
+    min-width: 280px; /* Minimum width before wrapping */
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); /* Soft shadow */
+    border-top: 5px solid #a6c967; /* Light green accent line */
+    text-align: left;
+    transition: transform 0.3s ease;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px); /* Subtle lift on hover */
+}
+
+.testimonial-quote {
+    font-size: 1.1em;
+    font-style: italic;
+    color: #444;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+/* Optional: Add a subtle quote icon using CSS pseudo-elements */
+.testimonial-quote::before {
+    content: "“";
+    font-size: 3em;
+    color: #d9ead3; /* Very light green */
+    position: absolute;
+    top: -10px;
+    left: -15px;
+    line-height: 1;
+    z-index: 0;
+}
+
+
+.customer-info {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.customer-avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+    border: 2px solid #a6c967;
+}
+
+.customer-name {
+    font-weight: bold;
+    color: #38761d; /* Matches the section title */
+    display: block;
+}
+
+.product-source {
+    font-size: 0.9em;
+    color: #888;
+}
+
+/* --- Responsive Design for Testimonials --- */
+@media (max-width: 900px) {
+    .testimonials-grid {
+        gap: 20px;
+    }
+    .testimonial-card {
+        flex: 0 0 calc(50% - 10px); /* 2 cards per row on tablets */
+    }
+}
+
+@media (max-width: 600px) {
+    .testimonial-card {
+        flex: 0 0 100%; /* 1 card per row on mobile */
+    }
+}
+/* --- Footer Styles --- */
+
+footer {
+    background-color: #38761d; /* Dark green background */
+    color: #f7f7f7; /* Light text for contrast */
+    padding-top: 50px;
+    font-family: Arial, sans-serif; /* Use your site's primary font family */
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px 40px;
+    flex-wrap: wrap; /* Allows columns to stack on small screens */
+    gap: 30px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px; /* Ensure columns don't get too narrow */
+}
+
+.footer-logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #ffffff;
+    margin-bottom: 15px;
+}
+
+.footer-col h4, .newsletter-title {
+    font-size: 1.2em;
+    color: #a6c967; /* Light green accent for headings */
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.footer-col p {
+    margin-bottom: 10px;
+    font-size: 0.95em;
+    line-height: 1.5;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+}
+
+.footer-col a {
+    color: #f7f7f7;
+    text-decoration: none;
+    transition: color 0.3s;
+    font-size: 0.95em;
+}
+
+.footer-col a:hover {
+    color: #a6c967; /* Highlight on hover */
+}
+
+/* Social Links */
+.social-links {
+    margin-top: 15px;
+}
+
+.social-links a {
+    display: inline-block;
+    color: #ffffff;
+    font-size: 1.2em;
+    margin-right: 15px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+}
+
+.social-links a:hover {
+    background-color: #a6c967;
+    border-color: #a6c967;
+}
+
+/* Newsletter Form */
+.newsletter-form input[type="email"] {
+    padding: 10px;
+    width: 60%;
+    border: none;
+    border-radius: 4px 0 0 4px;
+    outline: none;
+    color: #333;
+}
+
+.newsletter-form button {
+    padding: 10px 15px;
+    width: 40%;
+    background-color: #a6c967;
+    color: #38761d;
+    border: none;
+    cursor: pointer;
+    border-radius: 0 4px 4px 0;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.newsletter-form button:hover {
+    background-color: #b8e085;
+}
+
+/* Footer Bottom (Copyright Bar) */
+.footer-bottom {
+    text-align: center;
+    padding: 20px 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 0.85em;
+}
+
+.footer-bottom a {
+    color: #f7f7f7;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.footer-bottom a:hover {
+    text-decoration: underline;
+}
+
+
+/* --- Responsive Adjustment --- */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column; /* Stack columns vertically on mobile */
+        text-align: center;
+        padding-bottom: 20px;
+    }
+
+    .footer-col {
+        margin-bottom: 20px;
+        min-width: 100%;
+    }
+
+    .social-links {
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .newsletter-form {
+        display: flex;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+    
+    .newsletter-form input[type="email"],
+    .newsletter-form button {
+        width: 50%;
+    }
+}

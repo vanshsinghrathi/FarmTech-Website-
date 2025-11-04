@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub - Restaurant Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .hero {
+            background: linear-gradient(to right, #fed7aa, #fecaca);
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .restaurant-card,
+        .deal-card {
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            text-align: center;
+        }
+
+        .restaurant-image,
+        .deal-image {
+            background-color: #e5e7eb;
+            height: 120px;
+            border-radius: 8px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+
+<body class="bg-light">
+
+    <!-- Header -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-3" href="#">🍴 FoodieHub</a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index1.html">Restaurants</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2 class="fw-bold mb-4">Find the Best Restaurants</h2>
+        <input type="text" class="form-control w-50 mx-auto mb-3" placeholder="Search by cuisine or restaurant...">
+        <div>
+            <button class="btn btn-primary me-2">Book a Table</button>
+            <button class="btn btn-outline-dark">Order Now</button>
+        </div>
+    </section>
+
+    <!-- Featured Restaurants -->
+    <section class="container my-5">
+        <h3 class="fw-semibold mb-4">Featured Restaurants</h3>
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="restaurant-card">
+                    <img src="image.png" alt="Restaurant 1" class="img-fluid rounded mb-2">
+                    <p class="fw-medium">Restaurant 1</p>
+                </div>
+            </div>
+
+
+            <div class="col-6 col-md-3">
+                <div class="restaurant-card">
+                    <div class="restaurant-image"></div>
+                    <p class="fw-medium">Restaurant 2</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="restaurant-card">
+                    <div class="restaurant-image"></div>
+                    <p class="fw-medium">Restaurant 3</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="restaurant-card">
+                    <div class="restaurant-image"></div>
+                    <p class="fw-medium">Restaurant 4</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters -->
+    <section class="container my-5">
+        <h3 class="fw-semibold mb-4">Filter by</h3>
+        <button class="btn btn-outline-dark me-2">Veg</button>
+        <button class="btn btn-outline-dark me-2">Non-Veg</button>
+        <button class="btn btn-outline-dark me-2">Price</button>
+        <button class="btn btn-outline-dark">Rating</button>
+    </section>
+
+    <!-- Trending Deals -->
+    <section class="container my-5">
+        <h3 class="fw-semibold mb-4">Trending Deals</h3>
+        <div class="row g-4">
+            <div class="col-6 col-md-3">
+                <div class="deal-card">
+                    <div class="deal-image"></div>
+                    <p class="fw-medium">Deal 1</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="deal-card">
+                    <div class="deal-image"></div>
+                    <p class="fw-medium">Deal 2</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="deal-card">
+                    <div class="deal-image"></div>
+                    <p class="fw-medium">Deal 3</p>
+                </div>
+            </div>
+            <div class="col-6 col-md-3">
+                <div class="deal-card">
+                    <div class="deal-image"></div>
+                    <p class="fw-medium">Deal 4</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="container my-5">
+        <h3 class="fw-semibold mb-4">About Us</h3>
+        <p class="text-muted w-75">
+            We connect food lovers with the best local restaurants. Book tables, order food,
+            and discover trending cuisines near you.
+        </p>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center p-3 mt-5">
+        © 2025 FoodieHub. All Rights Reserved.
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

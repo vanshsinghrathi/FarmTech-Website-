@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="farmlog.png" alt="Farm Tech Logo" class="logo-img" />
+        <div class="logoch">🌾Farm Tech</div>
+
+        <div class="buy">
+          <button class="buy-button">Buy Now</button>
+        </div>
+      </div>
+      
+      <div></div>
+      <div class="nav-address">
+        <div class="mail">
+          <i class="fa-regular fa-envelope"></i>
+          <p class="mail-id">Vanshrathi361@gmail.com</p>
+        </div>
+        <div class="contact">
+          <i class="fa-solid fa-phone-volume"></i>
+          <p class="contact-id">+91-9310859610</p>
+        </div>
+        <div class="location">
+          <i class="fa-sharp fa-solid fa-location-dot"></i>
+          <p class="location-id">Uttar Pradesh,INDIA</p>
+        </div>
+        <div class="login">
+          <button class="login-btn">
+            <a class="login-button" href="login.html">login and Register</a>
+          </button>
+        </div>
+      </div>
+<div class="nav-button">
+  <button onclick="scrollToSection('all')" class="all-button">All</button>
+  <button onclick="scrollToSection('veg')" class="veg-button">Vegetables</button>
+  <button onclick="scrollToSection('veg')" class="fruits-button">Fruits</button>
+  <button onclick="scrollToSection('dairy')" class="dairy-button">Dairy</button>
+  <div class="search-icon">
+    <i class="fa-solid fa-magnifying-glass" id="searchIcon"></i>
+    <input type="text" id="searchInput" placeholder="Search...."
+  </div></div>
+
+    </header>
+
+    <div class="hero-section">
+      <div class="fade-in-text">
+        <span style="--delay: 0s">We</span>
+        <span style="--delay: 0.3s">grow</span>
+        <span style="--delay: 0.6s">with</span>
+        <span style="--delay: 0.9s">nature</span>
+        <span style="--delay: 1.2s">—</span>
+        <span style="--delay: 1.5s">fresh,</span>
+        <span style="--delay: 1.8s">chemical-free,</span>
+        <span style="--delay: 2.1s">and</span>
+        <span style="--delay: 2.4s">full</span>
+        <span style="--delay: 2.7s">of</span>
+        <span style="--delay: 3s">life.</span><br />
+        <span style="--delay: 3.3s">Discover</span>
+        <span style="--delay: 3.6s">the</span>
+        <span style="--delay: 3.9s">power</span>
+        <span style="--delay: 4.2s">of</span>
+        <span style="--delay: 4.5s">organic</span>
+        <span style="--delay: 4.8s">farming,</span>
+        <span style="--delay: 5.1s">where</span>
+        <span style="--delay: 5.4s">every</span>
+        <span style="--delay: 5.7s">vegetable</span>
+        <span style="--delay: 6s">tells</span>
+        <span style="--delay: 6.3s">a</span>
+        <span style="--delay: 6.6s">story</span>
+        <span style="--delay: 6.9s">of</span>
+        <span style="--delay: 7.2s">care,</span>
+        <span style="--delay: 7.5s">sustainability,</span>
+        <span style="--delay: 7.8s">and</span>
+        <span style="--delay: 8.1s">health.</span>
+      </div>
+    </div>
+    <div class="box">
+      <div class="box1">
+        <div class="box1-content"></div>
+      </div>
+      <div class="box2">
+        <div class="box2-content">
+          <span style="--delay: 0s">Our</span>
+          <span style="--delay: 0.2s">organic</span>
+          <span style="--delay: 0.4s">wheat</span>
+          <span style="--delay: 0.6s">is</span>
+          <span style="--delay: 0.8s">harvested</span>
+          <span style="--delay: 1s">using</span>
+          <span style="--delay: 1.2s">eco-friendly</span>
+          <span style="--delay: 1.4s">tractors</span>
+          <span style="--delay: 1.6s">that</span>
+          <span style="--delay: 1.8s">protect</span>
+          <span style="--delay: 2s">soil</span>
+          <span style="--delay: 2.2s">health</span>
+          <span style="--delay: 2.4s">and</span>
+          <span style="--delay: 2.6s">preserve</span>
+          <span style="--delay: 2.8s">natural</span>
+          <span style="--delay: 3s">nutrients.</span>
+          <span style="--delay: 3.2s">Customers</span>
+          <span style="--delay: 3.4s">love</span>
+          <span style="--delay: 3.6s">the</span>
+          <span style="--delay: 3.8s">rich</span>
+          <span style="--delay: 4s">taste</span>
+          <span style="--delay: 4.2s">and</span>
+          <span style="--delay: 4.4s">purity,</span>
+          <span style="--delay: 4.6s">knowing</span>
+          <span style="--delay: 4.8s">every</span>
+          <span style="--delay: 5s">grain</span>
+          <span style="--delay: 5.2s">is</span>
+          <span style="--delay: 5.4s">grown</span>
+          <span style="--delay: 5.6s">without</span>
+          <span style="--delay: 5.8s">chemicals</span>
+          <span style="--delay: 6s">and</span>
+          <span style="--delay: 6.2s">with</span>
+          <span style="--delay: 6.4s">care.</span>
+          <span style="--delay: 6.6s">It's</span>
+          <span style="--delay: 6.8s">farming</span>
+          <span style="--delay: 7s">that</span>
+          <span style="--delay: 7.2s">feels</span>
+          <span style="--delay: 7.4s">honest—</span>
+          <span style="--delay: 7.6s">and</span>
+          <span style="--delay: 7.8s">food</span>
+          <span style="--delay: 8s">that</span>
+          <span style="--delay: 8.2s">feels</span>
+          <span style="--delay: 8.4s">fresh.</span>
+        </div>
+      </div>
+    </div>
+    <div class="box3">
+      <div class="box3-content">
+        Our orchard is home to a vibrant variety of fruits, all grown with care
+        and without chemicals. From juicy mangoes to crisp guavas, every harvest
+        reflects our commitment to purity, sustainability, and natural taste.
+        Customers love the freshness—and the trust that comes with every bite.
+      </div>
+      <div class="box4">
+        <div class="box4-content"></div>
+      </div>
+    </div>
+    <div class="boxes3">
+      <div class="box-1">
+        <div class="box-1-content"></div>
+      </div>
+      <div class="box-2">
+        <div class="box-2-content"></div>
+      </div>
+      <div class="box-3">
+        <div class="box-3-content"></div>
+      </div>
+    </div>
+
+    <div class="boxescontent">
+      <div class="b1">
+        “Harvested from happy hives — our raw honey is untouched by chemicals
+        and rich in natural sweetness.”
+      </div>
+
+      <div class="b2">
+        “Fresh from pasture-raised cows, our milk is pure, wholesome, and packed
+        with natural nutrition.”
+      </div>
+      <div class="b3">
+        “Hand-churned with care — our butter brings the creamy richness of
+        traditional dairy to your table.”
+      </div>
+    </div>
+
+    
+
+    <div class="products">
+      <div class="ourproducts">Our Products</div>
+    </div>
+
+    <section id="all">
+    <div class="honey"> <h2><span class="icon">🍯🐝</span> Honey & Bee Products</h2>
+</div>
+
+
+    <div id="all"  class="listproduct">
+      <div class="product-card">
+        <img src="raw.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Raw Organic Honey</h3>
+          <p>
+            Harvested from happy hives, untouched by chemicals. Naturally sweet
+            and full of nutrients.
+          </p>
+          <p class="price">₹250 / 500ml</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="tulsi.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Tulsi Infused Honey</h3>
+          <p>
+            Raw honey blended with tulsi leaves for added immunity and flavor. Ideal for tea, toast, or warm water.
+          </p>
+          <p class="price">₹280 / 500ml</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="bees.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Beeswax Blocks</h3>
+          <p>
+           Pure beeswax for DIY skincare, candles, or natural polish. Sourced from clean, healthy hives.
+          </p>
+          <p class="price">₹150 / 100gm</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="honeycomb.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Natural Honeycomb</h3>
+          <p>
+            Edible honeycomb straight from the hive. Chewable, rich in antioxidants, and visually stunning.
+          </p>
+          <p class="price">₹350 / 250g</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+    
+    </div></section>
+
+
+
+        <div class="grainsandgeneral"> <h2><span class="icon">🌾</span> Grains and General</h2>
+</div>
+
+
+    <div class="listproduct">
+      <div class="product-card">
+        <img src="wheat.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Whole Wheat (Gehu)</h3>
+          <p>- Stone-ground and rich in fiber. Ideal for fresh, nutritious atta.
+
+
+
+          </p>
+          <p class="price">₹220 / 5 kg</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="rice.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Brown Rice</h3>
+          <p>
+            Unpolished and fiber-rich. Supports digestion and heart health.
+
+
+          </p>
+          <p class="price">₹180 / 2 kg</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="basmati.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Basmati rice</h3>
+          <p>
+           Aromatic long-grain rice, perfect for biryani and festive meals.
+
+
+          </p>
+          <p class="price">₹160 / 1 kg</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="maize.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Maize(makka)</h3>
+          <p>
+             Ground into flour for makki ki roti or enjoyed whole.
+
+
+          </p>
+          <p class="price">₹135 / 2 kg</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+    
+    </div>
+        </div>
+        <div > 
+</div>
+
+
+    <div class="listproduct">
+      <div class="product-card">
+        <img src="sorghum.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Sorghum(Jowar)</h3>
+          <p>
+            Gluten-free and protein-packed. Used in rotis and snacks.
+
+
+          </p>
+          <p class="price">₹150 / 2kg</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="millet.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Pearl Millet</h3>
+          <p>
+            A fiber-rich, gluten-free grain known for its high iron and energy content, commonly used in rotis and porridge.
+
+
+          </p>
+          <p class="price">₹120 / 2kg</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="barley.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Barley(jau)</h3>
+          <p>
+           A high-fiber grain used in soups, stews, and malted drinks; supports digestion and heart health
+          </p>
+          <p class="price">₹120 / 2kg</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="finger.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Finger Millet(Ragi)</h3>
+          <p>
+            A calcium-rich, gluten-free grain known for boosting bone health and energy; commonly used in rotis, dosas, and porridge.
+
+
+          </p>
+          <p class="price">₹130 / 2 kg</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+    
+    </div>
+    <section id="dairy">
+        <div class="honey"> <h2><span class="icon">🦬</span> Milk & Dairy Products</h2>
+</div>
+
+    <div class="listproduct">
+      <div class="product-card">
+        <img src="ghee.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3> Ghee (Clarified Butter)
+</h3>
+          <p>
+            Rich and aromatic cooking fat made from butter
+          </p>
+          <p class="price">₹600 / 500ml</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="dudh.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3>Dudh (Milk)</h3>
+          <p>
+            Fresh full-cream milk, ideal for drinking and cooking
+          </p>
+          <p class="price">₹80 /litre</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="paneer.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3> Paneer (Cottage Cheese)
+</h3>
+          <p>
+          Soft, fresh cheese perfect for curries and grilling
+          </p>
+          <p class="price">₹150 / 250gm</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+      <div class="product-card">
+        <img src="khoya.png" alt="Raw Honey" class="product-img" />
+        <div class="product-info">
+          <h3> Khoya (Milk Solids)
+</h3>
+          <p>
+            Thickened milk base used in sweets and desserts
+          </p>
+          <p class="price">₹450 /kg</p>
+          <button class="buy-btn">Buy Now</button>
+        </div>
+      </div>
+    
+    </div></section>
+    <section id="veg">
+        <div class="vegetable"> <h2><span class="icon">🛒</span> Fruits & Vegetables</h2>
+</div>
+<div class="vegetableslist">
+  <div class="product-veg">
+    <img src="potato.png" alt="maize" class="product-img"/>
+    <div class="veg-info">
+      <h3> Potato</h3>
+      <p> A versatile, energy-rich vegetable used in countless Indian dishes. </p>
+      <p class="veg-price">₹35-40 / 2 kg </p>
+      <button class="veg-button"> By Now</button>
+
+    </div>
+  </div>
+  <div class="product-veg">
+    <img src="tomato.png" alt="maize" class="product-img"/>
+    <div class="veg-info">
+      <h3> Tomato</h3>
+      <p> Adds tang and color to gravies, sauces, and salads.</p>
+      <p class="veg-price">₹35 / 1 kg </p>
+      <button class="veg-button"> By Now</button>
+
+    </div>
+  </div>
+  
+<div class="product-veg">
+    <img src="spinach.png" alt="maize" class="product-img"/>
+    <div class="veg-info">
+      <h3> Spinach</h3>
+      <p> Iron-rich leafy green used in curries and soups.</p>
+      <p class="veg-price">₹40 / 1 kg </p>
+      <button class="veg-button"> By Now</button>
+
+    </div>
+  </div>
+  
+<div class="product-veg">
+    <img src="cauliflower.png" alt="maize" class="product-img"/>
+    <div class="veg-info">
+      <h3> cauliflower</h3>
+      <p> Mild-flavored and fiber-rich; great in dry sabzis and pakoras. </p>
+      <p class="veg-price">₹135 / 2 kg </p>
+      <button class="veg-button"> By Now</button>
+
+    </div>
+  </div>
+
+
+
+
+</div>
+<div class="fruits-list">
+  <div class="product-veg">
+    <img src="apple.png" alt="maize" class="product-img"/>
+    <div class="veg-info">
+      <h3> Apple</h3>
+      <p>Rich in fiber and vitamin C; great for immunity and digestion.</p>
+      <p class="veg-price">₹135 / 1 kg </p>
+      <button class="veg-button"> By Now</button>
+
+    </div>
+  </div>
+  
+<div class="product-veg">
+    <img src="banana.png" alt="maize" class="product-img"/>
+    <div class="veg-info">
+      <h3> Banana</h3>
+      <p> Energy-boosting and potassium-rich; ideal for snacks and smoothies. </p>
+      <p class="veg-price">₹35 / 1 kg </p>
+      <button class="veg-button"> By Now</button>
+
+    </div>
+  </div>
+  
+<div class="product-veg">
+    <img src="mango.png" alt="maize" class="product-img"/>
+    <div class="veg-info">
+      <h3> Mango</h3>
+      <p> - Juicy and vitamin-rich; India’s favorite summer fruit. ₹70–₹220/kg depending on variety
+- 
+</p>
+      <p class="veg-price">₹50 / 1 kg </p>
+      <button class="veg-button"> By Now</button>
+
+    </div>
+  </div>
+  
+<div class="product-veg">
+    <img src="papaya.png" alt="maize" class="product-img"/>
+    <div class="veg-info">
+      <h3> Papaya</h3>
+      <p>Aids digestion and rich in vitamins A and C.</p>
+      <p class="veg-price">₹35 / 1 kg </p>
+      <button class="veg-button"> By Now</button>
+
+    </div>
+  </div>
+  
+
+</div></section>
+
+  
+</div>
+</div>
+
+
+
+<section class="customer-experience">
+    <div class="container">
+        <h2 class="section-title">⭐ What Our Customers Say</h2>
+        
+        <div class="testimonials-grid">
+            
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"The Brown Rice is unlike anything I've tried—rich flavor and perfect texture. Highly recommend Farm Tech for all my grains!"</p>
+                <div class="customer-info">
+                    <img src="choti.JPG" alt="Customer Avatar" class="customer-avatar">
+                    <div class="customer-details">
+                        <span class="customer-name">Sweta Rathi</span>
+                        <span class="product-source">Purchased: Brown Rice</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"I was skeptical about ordering apples online, but these were crisp, sweet, and delivered fresh. True organic quality!"</p>
+                <div class="customer-info">
+                    <img src="sakshi1.JPG" alt="Customer Avatar" class="customer-avatar">
+                    <div class="customer-details">
+                        <span class="customer-name">Sakhi Rathi</span>
+                        <span class="product-source">Purchased: Apple</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <p class="testimonial-quote">"The Raw Organic Honey has a beautiful, natural sweetness. Excellent for my morning tea. I appreciate the chemical-free promise."</p>
+                <div class="customer-info">
+                    <img src="amit.JPG" alt="Customer Avatar" class="customer-avatar">
+                    <div class="customer-details">
+                        <span class="customer-name">Amit</span>
+                        <span class="product-source">Purchased: Raw Honey</span>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</section>
+<footer>
+    <div class="footer-container">
+        
+        <div class="footer-col about-col">
+            <h3 class="footer-logo">Farm Tech</h3>
+            <p>We are committed to bringing you the freshest, chemical-free organic produce directly from Uttar Pradesh, India.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col links-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="#">About Us</a></li>
+                <li><a href="#">Our Farms</a></li>
+                <li><a href="#">Testimonials</a></li>
+                <li><a href="#">FAQ</a></li>
+                <li><a href="#">Blog</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col categories-col">
+            <h4>Shop</h4>
+            <ul>
+                <li><a href="#">Vegetables</a></li>
+                <li><a href="#">Fruits</a></li>
+                <li><a href="#">Grains</a></li>
+                <li><a href="#">Honey & Bee</a></li>
+                <li><a href="#">Dairy</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col contact-col">
+            <h4>Contact Us</h4>
+            <p>Uttar Pradesh, INDIA</p>
+            <p>Email: Vanshrathi361@gmail.com</p>
+            <p>Phone: +91-9310859610</p>
+            
+            <h4 class="newsletter-title">Join Our Newsletter</h4>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; 2025 Farm Tech. All Rights Reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+    </div>
+</footer>
+
+<script src="Script.js"></script>
+
+     
+  </body>
+</html>
